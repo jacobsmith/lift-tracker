@@ -3,7 +3,7 @@
     "start": "2027-01-01",
     "end": "2027-06-30"
   },
-  "updated": "2026-12-27T19:30:00.000Z",
+  "updated": "2026-12-28T14:45:00.000Z",
   "checkpoint": "2027-01-31",
   "goals": {
     "sessions": {
@@ -27,13 +27,13 @@
       "target": 155,
       "checkpoint": 135
     },
-    "shoulder": {
-      "label": "Shoulder press 1RM",
+    "incline": {
+      "label": "Incline bench, 8 reps",
       "unit": "lb",
-      "start": 71,
-      "current": 71,
-      "target": 85,
-      "checkpoint": 74
+      "start": 75,
+      "current": 75,
+      "target": 105,
+      "checkpoint": 80
     },
     "squat": {
       "label": "Squat reps at 220",

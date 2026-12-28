@@ -8,7 +8,7 @@ test("empty readings give the starting values", () => {
   assert.equal(g.sessions.current, 0);
   assert.equal(g.volume.current, 0);
   assert.equal(g.bench.current, 132);
-  assert.equal(g.shoulder.current, 71);
+  assert.equal(g.incline.current, 75);
   assert.equal(g.squat.current, 0);
   assert.equal(g.row.current, 115);
 });
@@ -31,13 +31,15 @@ test("bench uses the best of assessment and estimated sets", () => {
   assert.equal(g.bench.current, 144);
 });
 
-test("squat counts reps at 220 and row the heaviest 8-rep strict set", () => {
+test("squat counts reps at 220; row and incline the heaviest 8-rep set", () => {
   const g = build({
     squat: { sets: [{ date: "2027-02-20", weight: 220, reps: 10 }, { date: "2027-03-05", weight: 220, reps: 11 }, { date: "2026-12-20", weight: 220, reps: 12 }] },
     row: { sets: [{ date: "2027-03-05", weight: 150, reps: 8 }, { date: "2027-03-05", weight: 160, reps: 6 }] },
+    incline: { sets: [{ date: "2027-03-03", weight: 90, reps: 8 }, { date: "2027-03-03", weight: 100, reps: 5 }] },
   }, new Date("2027-03-06T00:00:00Z")).goals;
   assert.equal(g.squat.current, 11);
   assert.equal(g.row.current, 150);
+  assert.equal(g.incline.current, 90);
 });
 
 test("checkpoint is the next month end", () => {
