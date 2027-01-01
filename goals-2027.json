@@ -3,19 +3,19 @@
     "start": "2027-01-01",
     "end": "2027-06-30"
   },
-  "updated": "2026-12-28T14:45:00.000Z",
+  "updated": "2027-01-01T21:09:57.046Z",
   "checkpoint": "2027-01-31",
   "goals": {
     "sessions": {
       "label": "Sessions",
-      "current": 0,
+      "current": 1,
       "target": 75,
       "checkpoint": 13
     },
     "volume": {
       "label": "Total lifted",
       "unit": "lb",
-      "current": 0,
+      "current": 29523,
       "target": 1000000,
       "checkpoint": 171000
     },
