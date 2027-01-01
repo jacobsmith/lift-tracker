@@ -1,0 +1,55 @@
+{
+  "period": {
+    "start": "2027-01-01",
+    "end": "2027-06-30"
+  },
+  "updated": "2026-12-28T14:45:00.000Z",
+  "checkpoint": "2027-01-31",
+  "goals": {
+    "sessions": {
+      "label": "Sessions",
+      "current": 0,
+      "target": 75,
+      "checkpoint": 13
+    },
+    "volume": {
+      "label": "Total lifted",
+      "unit": "lb",
+      "current": 0,
+      "target": 1000000,
+      "checkpoint": 171000
+    },
+    "bench": {
+      "label": "Bench press 1RM",
+      "unit": "lb",
+      "start": 132,
+      "current": 132,
+      "target": 155,
+      "checkpoint": 135
+    },
+    "incline": {
+      "label": "Incline bench, 8 reps",
+      "unit": "lb",
+      "start": 75,
+      "current": 75,
+      "target": 105,
+      "checkpoint": 80
+    },
+    "squat": {
+      "label": "Squat reps at 220",
+      "unit": "reps",
+      "current": 0,
+      "target": 12,
+      "checkpoint": 0,
+      "bestTenRepWeight": 205
+    },
+    "row": {
+      "label": "Strict row, 8 reps",
+      "unit": "lb",
+      "start": 115,
+      "current": 115,
+      "target": 185,
+      "checkpoint": 135
+    }
+  }
+}
